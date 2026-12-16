@@ -1,0 +1,23 @@
+{
+  ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+  ".gitignore": "6e96bdbe61a7be739737844af16fc71b1d933f32d7271fcafa2569748ef7a1d3",
+  "BOUNDARIES.md": "b3ff943e519172927a310b48ea09ad2d11612803b9a879dc531ee3d70809f4ed",
+  "COMPARISON.md": "0c7b04ae92daf267c663d6ba85a4b68eff41bea982b3324238a135ec241dff78",
+  "CONTRACT.md": "00df3ccde5c88c1f0d635c2d8b7ac084fc7a8747528d2e9607282e5fc5dd3eed",
+  "LICENSE": "d52cf027ae8a187942a6bf666797b3d8e1dcc88010fd1ac1cf6ab17ba703553f",
+  "QUICKSTART.zh-CN.md": "3dcf4b7ef7a2cc86d0782df9c628fe09624d74ab8d54c87fb3a3a7e28a89feab",
+  "README.md": "2a64e14b0aaccbb94acac267582ef294315d1e3f113f671c7fea1692c35f6e85",
+  "RELEASE_NOTES.md": "56ee4c0a4389d53a42eab5ac858cd159f109e2a9e299d6a1874d79db7f795a9a",
+  "START-HERE.zh-CN.md": "73e90c2157084a9053ea86e429b2a4e8a7257b60b5b726420fc72a9479da2edf",
+  "daedalus_handouts/__init__.py": "ca6d56a5e3191c24a3751f9cadb4561678e1e6a173551c73b6d4c009d0da3236",
+  "daedalus_handouts/__main__.py": "d68a508d881e2d4e0c3fa52874efc4a1d9a19153f3af3becf0961744d8ce2731",
+  "daedalus_handouts/compiler.py": "9f0e25c3d399a85b001c4ef523d00dc53e0f3650e5349305ceb73b8b01e6d021",
+  "daedalus_handouts/io_guard.py": "acb13d32e6bc041a9b28e2b507706918a934878bf9d8ba2104bd1b23a1c3d86c",
+  "examples/demo.py": "3e4751bc2f278dd0580968ce89d68d4e039e58410b3f8d79ae135d1ff7c6c26e",
+  "examples/fixtures/README.md": "12c0cf59f2e0b9631be204eb452455ab4ad439d8444c8513e14f580b263ea296",
+  "examples/fixtures/lesson.json": "fbb10e5fdcf9c0fe67738fb6d065cd4570e9626bde90609df586a59e3cfbb828",
+  "examples/walkthrough.py": "38f92bbda4f96c299c2596d07d3d7c7629344df42f5edb4dbd970e2c1cd7c326",
+  "tests/test_portable.py": "cdc746286101b11c373760cc63dda070f38ce4ce334e9e25d9648c90a199791f",
+  "tests/test_workflow.py": "b689af1200be6374b124376e15e0b3d4ef607201f3efaeb57a0eeb2f9ed646eb",
+  "tools/portable.py": "b90c170b85f7ae2b73202ea064c034bd3d8a17849f57b3ce48c45bdfadf15a1e"
+}
